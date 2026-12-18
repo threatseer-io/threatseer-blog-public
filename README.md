@@ -14,6 +14,12 @@ are made in our source, and they appear here and on threatseer.io with the next 
 To report a vulnerability in a ThreatSeer product, use
 [threatseer.io/.well-known/security.txt](https://threatseer.io/.well-known/security.txt) instead.
 
+## Licence
+
+The posts are licensed under [CC BY 4.0](LICENSE): you may share and adapt them, including
+commercially, as long as you credit ThreatSeer and link to the original post. The ThreatSeer name and
+logo, and the Warden data shown in the live CVE cards on threatseer.io, are not covered by this licence.
+
 ## Post format
 
 Each post is `posts/YYYY-MM-DD-slug/index.md`: YAML frontmatter (title, date, summary, category,
